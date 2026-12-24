@@ -1,0 +1,6 @@
+{
+  "name": "scopyocr-site-build",
+  "private": true,
+  "scripts": { "build": "node build.js" },
+  "devDependencies": { "@fontsource-variable/schibsted-grotesk": "^5.0.0", "katex": "0.19.1" }
+}

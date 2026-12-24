@@ -1,0 +1,11 @@
+[
+ {"html":"Solve $2x^2 - 5x + 3 = 0$ and write each answer as a fraction.",
+  "text":"1. Solve 2x² - 5x + 3 = 0 and write each answer as a fraction.",
+  "latex":"1. Solve $2x^{2} - 5x + 3 = 0$ and write each answer as a fraction."},
+ {"html":"Maya borrows $P = 18000$ dollars for 48 months at a monthly rate of $r = 0.005$. Find her payment. $$M = \\frac{P r}{1 - (1 + r)^{-48}}$$",
+  "text":"2. Maya borrows P = 18000 dollars for 48 months at a monthly rate of r = 0.005. Find her payment.\nM = Pr/(1 - (1 + r)⁻⁴⁸)",
+  "latex":"2. Maya borrows $P = 18000$ dollars for 48 months at a monthly rate of $r = 0.005$. Find her payment.\n$$M = \\frac{Pr}{1 - (1 + r)^{-48}}$$"},
+ {"html":"If $\\frac{3}{4}$ of a tank is filled in $\\frac{2}{5}$ of an hour, how long does it take to fill the whole tank?",
+  "text":"3. If 3/4 of a tank is filled in 2/5 of an hour, how long does it take to fill the whole tank?",
+  "latex":"3. If $\\frac{3}{4}$ of a tank is filled in $\\frac{2}{5}$ of an hour, how long does it take to fill the whole tank?"}
+]

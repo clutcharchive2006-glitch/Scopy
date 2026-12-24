@@ -1,0 +1,17 @@
+# scopyocr.com: static files only, served by one Cloudflare Worker (same account as dnsmailcheck.com).
+# A push to main deploys through Workers Builds (root directory: site). By hand: cd site && npx --yes wrangler deploy
+# To change a page: edit build/, run `npm run build` in build/, commit public/ too.
+name = "scopyocr"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+# Custom domains create their own DNS records and certificates. The email (MX, SPF, DKIM) records are separate: leave them.
+routes = [
+  { pattern = "scopyocr.com", custom_domain = true },
+  { pattern = "www.scopyocr.com", custom_domain = true },
+]
+
+[assets]
+directory = "./public"
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"
