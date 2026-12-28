@@ -170,7 +170,7 @@ page({
   file: "privacy", title: "Scopy privacy policy", desc: "Scopy reads everything on your device. It collects nothing, uploads nothing and has no tracking.",
   body: `<article class="wrap doc">
 <h1>Privacy policy</h1>
-<p class="meta">Last updated December 24, 2026</p>
+<p class="meta">Last updated December 28, 2026</p>
 <p class="big">Scopy does its work on your device. It does not collect, upload, sell or share your data.</p>
 <h2>What Scopy reads</h2>
 <p>When you draw a box, Scopy takes a picture of the visible tab, keeps the part inside your box and reads the text and formulas in it. It may also read the page’s own text in that area, because that is more accurate. All of this happens in your browser’s memory, only to show you the result. Pictures and results are not saved to disk or sent anywhere, to us or to anyone else.</p>
@@ -180,6 +180,7 @@ page({
 <ul>
 <li>which features are on, and the sites you asked Scopy to leave alone. If you use Chrome Sync, Google copies these between your own devices.</li>
 <li>whether you last used text or LaTeX, and where you left the result panel. These stay on this device.</li>
+<li>how many results you have copied (up to five) and on which days (up to three), only to decide when to ask for a review. This stays on this device.</li>
 </ul>
 <p>Removing Scopy from Chrome clears what it saved on that device.</p>
 <h2>Why Scopy asks for each permission</h2>
